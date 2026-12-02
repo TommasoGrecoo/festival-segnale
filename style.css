@@ -324,3 +324,19 @@ button:focus {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Meteo: riquadro semplice, coerente con le schede degli indirizzi. */
+.meteo-box {
+  max-width: 32rem;
+  padding: 1.25rem;
+  border: 1px solid #b7c0b7;
+  border-radius: 0.75rem;
+}
+.meteo-box p { margin: 0 0 0.5rem; }
+.meteo-valori {
+  font-family: var(--font-titoli);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.meteo-valori:empty { display: none; }
+.meteo-fonte { color: #46564b; font-size: 0.875rem; }
